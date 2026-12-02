@@ -72,7 +72,11 @@ math.html
 ```
 views.py
 ```
+from django.shortcuts import render
 
+def churn_rate(request):
+    1 = float(request.POST.get('lost', '0'))
+    i = float(request.POST.get('lnitial', '0'))
     churnrate = (l/i)*100 if request.method == 'POST' else 0
 
     print("Customerslost =", l)
