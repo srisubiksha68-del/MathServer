@@ -42,9 +42,8 @@ Render the result to the HTML template.
 Publish the website in Localhost.
 
 ## PROGRAM:
-math.html
 ```
-
+math.html
 <html>
     <head>
         <title>Samplepage</title>
@@ -72,11 +71,7 @@ math.html
 </html>
 ```
 views.py
-from django.shortcuts import render
-
-def churn_rate(request):
-    l = float(request.POST.get('lost', '0'))
-    i = float(request.POST.get('initial', '0'))
+```
 
     churnrate = (l/i)*100 if request.method == 'POST' else 0
 
@@ -91,6 +86,7 @@ def churn_rate(request):
     )
 ```
 urls.py
+```
 from django.contrib import admin
 from django.urls import path
 from mathapp import views
